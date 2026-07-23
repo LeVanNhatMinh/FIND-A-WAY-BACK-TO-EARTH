@@ -37,7 +37,7 @@ jobs:
       - name: Build web version
         run: |
           # pygbag expects the main file to be named main.py, which we already created
-          pygbag --build .
+          pygbag --build --disable-sound-format-error .
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
